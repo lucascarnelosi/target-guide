@@ -11,7 +11,7 @@ export function ProcedureInstruction(p: ProcedureInstructionProps) {
             className="flex flex-col flex-1 items-start w-full"
           >
             {instruction.description &&
-              <p className="mb-3 max-w-2/3">{instruction.description}</p>
+              <p className="mb-3 max-w-[70%] wrap-anywhere">{instruction.description}</p>
             }
             {instruction.image &&
               <img
