@@ -8,15 +8,15 @@ export const departments = [
         title: "PEDIDO PENDENTE EXPEDIÇÃO, SEPARAÇÃO E FATURAMENTO",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/ped_pend_fat/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/ped_pend_fat/img1.png",
             description: "Seleciona os pedidos e roteiriza"
           },
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/ped_pend_fat/img2.png",
+            image: "/images/storageLogisticsInstructionsImages/ped_pend_fat/img2.png",
             description: "Pega os pedidos roteirizados e imprime"
           },
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/ped_pend_fat/img3.png",
+            image: "/images/storageLogisticsInstructionsImages/ped_pend_fat/img3.png",
             description: "Fatura os pedidos. OBS: Para avarias, necessário incluir o pedido de venda como tal, depois faturar aqui"
           }
         ]
@@ -26,7 +26,7 @@ export const departments = [
         title: "CONSULTA NF FORNECEDOR",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/cons_nf_forn/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/cons_nf_forn/img1.png",
             description: "Lançar validade e lote"
           }
         ]
@@ -36,7 +36,7 @@ export const departments = [
         title: "CONSULTA MOVIMENTAÇÃO ESTOQUE",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/cons_mov_est/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/cons_mov_est/img1.png",
             description: "Pode ser usado para consultar movimentações e posição de estoque. Aplique os filtros que achar necessário."
           }
         ]
@@ -46,7 +46,7 @@ export const departments = [
         title: "MOVIMENTAÇÃO EXCEPCIONAL",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/mov_excepc/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/mov_excepc/img1.png",
             description: "Movimentação entre estoques"
           }
         ]
@@ -56,7 +56,7 @@ export const departments = [
         title: "CONFIRMAÇÃO ENTREGA",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/conf_entrega/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/conf_entrega/img1.png",
             description: "Fechar roteiro"
           }
         ]
@@ -66,7 +66,7 @@ export const departments = [
         title: "CONSULTA ROTEIRO ENTREGA",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/cons_rot_entrega/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/cons_rot_entrega/img1.png",
             description: "Roteiros em aberto"
           }
         ]
@@ -76,7 +76,7 @@ export const departments = [
         title: "PEDIDO PENDENTE DE EXPEDIÇÃO",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/ped_pend_exp/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/ped_pend_exp/img1.png",
             description: "Imprimir mapa para separação"
           }
         ]
@@ -86,7 +86,7 @@ export const departments = [
         title: "ADMINISTRAÇÃO DE NF",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/adm_nf/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/adm_nf/img1.png",
             description: "Devolução"
           }
         ]
@@ -96,11 +96,11 @@ export const departments = [
         title: "TARGET NF-E PAINEL",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/target_nfe_painel/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/target_nfe_painel/img1.png",
             description: "Utilizado para reimprimir notas"
           },
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/target_nfe_painel/img2.png",
+            image: "/images/storageLogisticsInstructionsImages/target_nfe_painel/img2.png",
             description: ""
           }
         ]
@@ -110,7 +110,7 @@ export const departments = [
         title: "INCLUSÃO PEDIDO DE VENDA",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/inclus_ped_vend/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/inclus_ped_vend/img1.png",
             description: "Entrada em avarias ou vencimentos. Seleciona a empresa Virginia e o tipo de venda como quebra de estoque"
           }
         ]
@@ -120,7 +120,7 @@ export const departments = [
         title: "POSIÇÃO ESTOQUE POR LOTE",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/pos_est_p_lote/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/pos_est_p_lote/img1.png",
             description: "Utilizado para verificar a quantidade em estoque por data de validade"
           }
         ]
@@ -130,11 +130,11 @@ export const departments = [
         title: "CADASTRO ENDEREÇO DE ESTOQUE",
         instructions: [
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/cad_end_est/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/cad_end_est/img1.png",
             description: "Busque pela tela Cadastro de endereços de estoque"
           },
           {
-            image: "/src/assets/storageLogisticsInstructionsImages/cad_end_est/img2.png",
+            image: "/images/storageLogisticsInstructionsImages/cad_end_est/img2.png",
             description: "Cadastrar novo endereço de estoque"
           }
         ]
@@ -154,7 +154,7 @@ export const departments = [
         title: "ADMINISTRAÇÃO ATIVIDADES LOGÍSTICAS",
         instructions: [
           { 
-            image: "/src/assets/storageLogisticsInstructionsImages/adm_ativ_logist/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/adm_ativ_logist/img1.png",
             description: "Modificar algum pedido de venda"
           }
         ]
@@ -164,7 +164,7 @@ export const departments = [
         title: "IMPORTAÇÃO XML E AUTORIZAÇÃO",
         instructions: [
           { 
-            image: "/src/assets/storageLogisticsInstructionsImages/imp_xml_autor/img1.png",
+            image: "/images/storageLogisticsInstructionsImages/imp_xml_autor/img1.png",
             description: "Indique a pasta correspondente para mostrar os dados dos XML's baixados, selecione e importe os arquivos que deseja."
           },
           { 
@@ -172,7 +172,7 @@ export const departments = [
             description: "Para facilitar na importação, crie uma pasta no seu computador própria para downloads de arquivos .xml"
           },
           { 
-            image: "/src/assets/storageLogisticsInstructionsImages/imp_xml_autor/img2.png",
+            image: "/images/storageLogisticsInstructionsImages/imp_xml_autor/img2.png",
             description: "Na tela de autorização de XML, autorize a nota se tudo estiver correto."
           }
         ]
@@ -198,19 +198,19 @@ export const departments = [
         title: "INDENIZAÇÕES",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/indenizacoes/img1.png",
+            image: "/images/salesInstructionsImages/indenizacoes/img1.png",
             description: "Para liberar um cliente para indenização, vamos à tela indenizações, clicamos no canto superior esquerdo e selecionamos o caminho 'perfis'."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/indenizacoes/img2.png",
+            image: "/images/salesInstructionsImages/indenizacoes/img2.png",
             description: "O vendedor nos dirá qual o perfil do cliente, com nota fiscal ou sem nota fiscal."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/indenizacoes/img3.png",
+            image: "/images/salesInstructionsImages/indenizacoes/img3.png",
             description: "Após isso, clicaremos no perfil indicado e adicionaremos o cliente para este tipo de indenização. É só salvar e avisar ao vendedor que sincronize seu mob."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/indenizacoes/img4.png",
+            image: "/images/salesInstructionsImages/indenizacoes/img4.png",
             description: "Para alterar o prazo de indenizações, vá em configurações e mude para a quantidade de tempo que precisa acrescentar, sendo nosso padrão de aumento um ano. Depois da nota lançada retorne a 180 dias, prazo normal utilizado."
           }
         ]
@@ -220,15 +220,15 @@ export const departments = [
         title: "INCLUSÃO MANUAL PEDIDO DE VENDA",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/incl_man_ped_v/img1.png",
+            image: "/images/salesInstructionsImages/incl_man_ped_v/img1.png",
             description: "Acesse a tela de inclusão de pedido de venda, e selecione o cliente que você quer lançar o pedido manualmente."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/incl_man_ped_v/img2.png",
+            image: "/images/salesInstructionsImages/incl_man_ped_v/img2.png",
             description: "Mantenha a tabela de preço e modo de entrega já atribuídos. Se for um pedido para retirada, avise o setor da logística para que façam a separação e planejem a retirada."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/incl_man_ped_v/img3.png",
+            image: "/images/salesInstructionsImages/incl_man_ped_v/img3.png",
             description: "Faça a busca do produto que quer faturar, selecione  a quantidade desejada e adicione ao pedido dando enter. Depois de escolher os produtos, atribua o tipo de venda para venda normal (condição de pagamento muda de cliente para cliente)."
           },
         ]
@@ -238,15 +238,15 @@ export const departments = [
         title: "TABELA DE PREÇOS",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/tab_precos/img1.png",
+            image: "/images/salesInstructionsImages/tab_precos/img1.png",
             description: "Na tela Tabela de Preços, preencha os campos indicados:"
           },
           { 
-            image: "/src/assets/salesInstructionsImages/tab_precos/img2.png",
+            image: "/images/salesInstructionsImages/tab_precos/img2.png",
             description: "Para vincular valores a essa tabela, é necessário acessar o cadastro de produtos e digitar o valor de venda para aquela tabela."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/tab_precos/img3.png",
+            image: "/images/salesInstructionsImages/tab_precos/img3.png",
             description: "É possível gerar uma tabela de preço com valor percentual para um fabricante selecionado."
           }
         ]
@@ -256,27 +256,27 @@ export const departments = [
         title: "CADASTRO DE PRODUTOS",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/cad_prod/img1.png",
+            image: "/images/salesInstructionsImages/cad_prod/img1.png",
             description: "Preencha todos os campos necessários indicados abaixo, utilizando as informações do produto encaminhadas pelo supervisor de vendas."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_prod/img2.png",
+            image: "/images/salesInstructionsImages/cad_prod/img2.png",
             description: ""
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_prod/img3.png",
+            image: "/images/salesInstructionsImages/cad_prod/img3.png",
             description: ""
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_prod/img4.png",
+            image: "/images/salesInstructionsImages/cad_prod/img4.png",
             description: "Após efetivar o produto, as demais configurações serão liberadas. Primeiramente, cadastro de comissão:"
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_prod/img5.png",
+            image: "/images/salesInstructionsImages/cad_prod/img5.png",
             description: "Cadastro de dados de IPI do produto:"
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_prod/img6.png",
+            image: "/images/salesInstructionsImages/cad_prod/img6.png",
             description: "Consulte com a Escoplan as questões tributárias para venda e cadastre as especificidades de ICMS, após ter uma nota de compra emitida. E por fim, realize a liberação fiscal depois de tudo configurado."
           }
         ]
@@ -286,7 +286,7 @@ export const departments = [
         title: "CANCELAMENTO DE PEDIDO",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/cancel_ped/img1.png",
+            image: "/images/salesInstructionsImages/cancel_ped/img1.png",
             description: "Insira o número do pedido que deseja cancelar. Selecione-o e efetive no botão Cancelamento."
           }
         ]
@@ -296,7 +296,7 @@ export const departments = [
         title: "CONSULTA PEDIDO DE VENDA",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/cons_ped_vend/img1.png",
+            image: "/images/salesInstructionsImages/cons_ped_vend/img1.png",
             description: "Selecione ao menos um filtro e consulte ou acompanhe os pedidos de venda."
           }
         ]
@@ -306,7 +306,7 @@ export const departments = [
         title: "NÚMERO DE COTAÇÕES",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/num_cot/img1.png",
+            image: "/images/salesInstructionsImages/num_cot/img1.png",
             description: "Acesse o painel target e vá em configurações do Target Mob. No grupo vendedor, clique em editar e na seção de cotação altere para a quantidade desejada. Após essa alteração avise no grupo 'cotações target' no WhatsApp."
           }
         ]
@@ -316,11 +316,11 @@ export const departments = [
         title: "ALTERAÇÃO PEDIDO",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/alter_ped/img1.png",
+            image: "/images/salesInstructionsImages/alter_ped/img1.png",
             description: "Preencha os filtros de acordo com as informações conhecidas para localizar o pedido, clique no pedido e logo em seguida em alteração."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/alter_ped/img2.png",
+            image: "/images/salesInstructionsImages/alter_ped/img2.png",
             description: "Selecione um motivo e escreva uma observação, depois faça as alterações, seja corte ou alteração de valores e efetive."
           }
         ]
@@ -330,27 +330,27 @@ export const departments = [
         title: "CADASTRO DE NOVOS CLIENTES",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/cad_nov_cli/img1.png",
+            image: "/images/salesInstructionsImages/cad_nov_cli/img1.png",
             description: "Link onde são enviadas as informações: https://docs.google.com/spreadsheets/d/1uS3MezzLubwAiSt-gz5Z0UeeoW4vwqpfLmGJK5REcnw/edit?resourcekey=&gid=1499637450#gid=1499637450."
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_nov_cli/img2.png",
+            image: "/images/salesInstructionsImages/cad_nov_cli/img2.png",
             description: ""
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_nov_cli/img3.png",
+            image: "/images/salesInstructionsImages/cad_nov_cli/img3.png",
             description: ""
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_nov_cli/img4.png",
+            image: "/images/salesInstructionsImages/cad_nov_cli/img4.png",
             description: ""
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_nov_cli/img5.png",
+            image: "/images/salesInstructionsImages/cad_nov_cli/img5.png",
             description: ""
           },
           { 
-            image: "/src/assets/salesInstructionsImages/cad_nov_cli/img6.png",
+            image: "/images/salesInstructionsImages/cad_nov_cli/img6.png",
             description: ""
           }
         ]
@@ -360,7 +360,7 @@ export const departments = [
         title: "CADASTRO PROMOTORES VPR",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/cad_prom_vpr/img1.png",
+            image: "/images/salesInstructionsImages/cad_prom_vpr/img1.png",
             description: "No site https://v2.intranetvirginia.com.br/promotores, vá em promotores e depois cadastrar. Coloque um código, nome completo, cpf, telefone e senha (por padrão usamos: 123@Promotor)."
           }
         ]
@@ -370,7 +370,7 @@ export const departments = [
         title: "ALTERAÇÃO CLIENTES/PROMOTOR",
         instructions: [
           { 
-            image: "/src/assets/salesInstructionsImages/alter_cli_prom/img1.png",
+            image: "/images/salesInstructionsImages/alter_cli_prom/img1.png",
             description: "Na tela Associação Cliente X Vendedor, localize o promotor, clique no ícone da folha e busque o cliente desejado. Após efetivado não o coloque como vendedor prioritário, recuse na tela de aviso que irá abrir. Caso queira excluir um cliente, selecione-o, clique no botão X em vermelho e efetive a alteração."
           }
         ]
@@ -386,7 +386,7 @@ export const departments = [
         title: "ENTRADA NF FORNECEDOR",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/ent_nf_forn/img1.png",
+            image: "/images/financialInstructionsImages/ent_nf_forn/img1.png",
             description: "Preencha os campos indicados com as informações."
           }
         ]
@@ -396,7 +396,7 @@ export const departments = [
         title: "ADMINISTRAÇÃO DESPESAS",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/adm_desp/img1.png",
+            image: "/images/financialInstructionsImages/adm_desp/img1.png",
             description: "Consultar contas a pagar"
           }
         ]
@@ -406,7 +406,7 @@ export const departments = [
         title: "PEDIDOS PENDENTES CRÉDITO",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/ped_pend_cred/img1.png",
+            image: "/images/financialInstructionsImages/ped_pend_cred/img1.png",
             description: "Nesta tela do target ficarão os clientes que por alguma pêndencia financeira estão bloqueados para realizar outro pedido, cabendo análise do financeiro para liberação."
           }
         ]
@@ -416,7 +416,7 @@ export const departments = [
         title: "LIQUIDAÇÃO MANUAL TíTULOS",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/liq_man_tit/img1.png",
+            image: "/images/financialInstructionsImages/liq_man_tit/img1.png",
             description: "Selecione pelos filtros o título que deseja liquidar."
           }
         ]
@@ -426,15 +426,15 @@ export const departments = [
         title: "CADASTRO DE CLIENTE COMO FORNECEDOR",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/cad_cli_forn/img1.png",
+            image: "/images/financialInstructionsImages/cad_cli_forn/img1.png",
             description: "Siga as indicações para o cadastro com as informações fornecidas. No campo Conta Contábil, selecione o tipo de fornecedor que ele é para a empresa (opções ja cadastradas)."
           },
           { 
-            image: "/src/assets/financialInstructionsImages/cad_cli_forn/img2.png",
+            image: "/images/financialInstructionsImages/cad_cli_forn/img2.png",
             description: "Caso seja um fornecedor de nossos produtos comercializados, acesse a seção fabricantes para associar com o fabricante correspondente."
           },
           { 
-            image: "/src/assets/financialInstructionsImages/cad_cli_forn/img3.png",
+            image: "/images/financialInstructionsImages/cad_cli_forn/img3.png",
             description: "Efetive a associação Fornecedor X Fabricante."
           }
         ]
@@ -454,11 +454,11 @@ export const departments = [
         title: "INDENIZAÇÃO",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/indenizacao/img1.png",
+            image: "/images/financialInstructionsImages/indenizacao/img1.png",
             description: "Para aceitar ou recusar as indenizações enviadas pelos vendedores e promotores."
           },
           { 
-            image: "/src/assets/financialInstructionsImages/indenizacao/img2.png",
+            image: "/images/financialInstructionsImages/indenizacao/img2.png",
             description: ""
           }
         ]
@@ -468,11 +468,11 @@ export const departments = [
         title: "ESTORNO DE ARQUIVO REMESSA",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/est_arq_rem/img1.png",
+            image: "/images/financialInstructionsImages/est_arq_rem/img1.png",
             description: "Caso a remessa de títulos enviada ao banco for gerada errada, selecione o título a ser extornado."
           },
           { 
-            image: "/src/assets/financialInstructionsImages/est_arq_rem/img2.png",
+            image: "/images/financialInstructionsImages/est_arq_rem/img2.png",
             description: ""
           }
         ]
@@ -482,7 +482,7 @@ export const departments = [
         title: "ROTEIROS PENDENTES PARA ACERTO DE CONTAS",
         instructions: [
           { 
-            image: "/src/assets/financialInstructionsImages/rot_pend_ac_cont/img1.png",
+            image: "/images/financialInstructionsImages/rot_pend_ac_cont/img1.png",
             description: "Conferência de informações do mapa para dar fechamento no acerto de contas."
           }
         ]
@@ -498,11 +498,11 @@ export const departments = [
         title: "FISCAL",
         instructions: [
           { 
-            image: "/src/assets/accountingInstructionsImages/fiscal/img1.png",
+            image: "/images/accountingInstructionsImages/fiscal/img1.png",
             description: ""
           },
           { 
-            image: "/src/assets/accountingInstructionsImages/fiscal/img2.png",
+            image: "/images/accountingInstructionsImages/fiscal/img2.png",
             description: ""
           }
         ]
@@ -512,7 +512,7 @@ export const departments = [
         title: "LIVROS",
         instructions: [
           { 
-            image: "/src/assets/accountingInstructionsImages/livros/img1.png",
+            image: "/images/accountingInstructionsImages/livros/img1.png",
             description: "Retirar Livros - Registros de Entrada."
           },
         ]
@@ -522,15 +522,15 @@ export const departments = [
         title: "NF-E PAINEL",
         instructions: [
           { 
-            image: "/src/assets/accountingInstructionsImages/nfe_painel/img1.png",
+            image: "/images/accountingInstructionsImages/nfe_painel/img1.png",
             description: "Acesse o Target NF-e Painel"
           },
           { 
-            image: "/src/assets/accountingInstructionsImages/nfe_painel/img2.png",
+            image: "/images/accountingInstructionsImages/nfe_painel/img2.png",
             description: "Baixe XML de NF's autorizadas, em massa."
           },
           { 
-            image: "/src/assets/accountingInstructionsImages/nfe_painel/img3.png",
+            image: "/images/accountingInstructionsImages/nfe_painel/img3.png",
             description: "Compacte em uma pasta."
           }
         ]
@@ -540,7 +540,7 @@ export const departments = [
         title: "POSIÇÃO DE ESTOQUE",
         instructions: [
           { 
-            image: "/src/assets/accountingInstructionsImages/pos_estoq/img1.png",
+            image: "/images/accountingInstructionsImages/pos_estoq/img1.png",
             description: ""
           }
         ]
